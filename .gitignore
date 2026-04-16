@@ -1,0 +1,16 @@
+# Python缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境（必加！不上传虚拟环境文件夹）
+venv/
+env/
+ENV/
+
+# 依赖清单（可选，建议保留）
+requirements.txt
+
+# 日志/临时文件
+*.log
+*.tmp
